@@ -13,3 +13,4 @@ __pycache__/
 
 # AWS SAM build output
 .aws-sam/
+CLAUDE.md # tells Git to ignore the file
