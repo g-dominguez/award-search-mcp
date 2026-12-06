@@ -45,7 +45,7 @@ Tests and evals both replace Seats.aero with saved, made-up responses, so they n
 
 ```mermaid
 flowchart LR
-    pytest[pytest, 40 tests] --> code[search + server code] --> fake1[("fake network: tests/fixtures")]
+    pytest[pytest, 53 tests] --> code[search + server code] --> fake1[("fake network: tests/fixtures")]
     evals["evals: claude -p, 8 prompts"] --> mcp[MCP server process] --> fake2[("fake Seats.aero: evals/fixtures")]
     evals -. "fuzzy rules" .-> judge[Claude Haiku judge]
 ```
